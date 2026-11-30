@@ -1,0 +1,36 @@
+# Cloudlord.management
+
+> Cloudlord.management is an internet surreal estate holding company: the home for the websites, publications, gatherings, and experiments by Kristoffer Tjalve.
+
+Base URL: https://cloudlord.management/
+
+Kristoffer Tjalve is an independent organizer and curator working from Athens, Greece. His practice explores the web as a medium and material through websites, awards, gatherings, and printed publications.
+
+The site's "estates" are creative projects. The links below lead to the site's public Markdown source descriptions. Follow each description's links for the project's own website and further information.
+
+## About
+
+- [Home](https://cloudlord.management/): Main website and navigation, with messages, a calendar, and photographs.
+- [Overview](https://cloudlord.management/content/home.md): Short introduction to Cloudlord.management.
+- [Owner](https://cloudlord.management/content/about/owner.md): Kristoffer Tjalve's biography, practice, and profile links.
+- [Partners](https://cloudlord.management/content/about/partners.md): People connected with Cloudlord.management.
+- [Press](https://cloudlord.management/content/about/press.md): Interviews, features, podcasts, and press contact.
+- [Contact](https://cloudlord.management/content/about/contact.md): Business inquiries and representation.
+
+## Estates
+
+- [Naive Yearly](https://cloudlord.management/content/estates/naive-yearly.md): A traveling gathering exploring the web as a medium and material.
+- [Diagram](https://cloudlord.management/content/estates/diagram-website.md): A curated map of internet philosophies, independent web culture, and alternative ways to navigate the internet.
+- [Naive Weekly](https://cloudlord.management/content/estates/naive-weekly.md): An independent publication and living archive of the Poetic Web, begun in 2018.
+- [Tiny Awards](https://cloudlord.management/content/estates/tiny-awards.md): An annual celebration of small, poetic, creative, handmade websites.
+- [My Girlfriend Is an Artist](https://cloudlord.management/content/estates/my-girlfriend-is-an-artist.md): A personal love project featuring analogue photographs by Ana Šantl and writing by Kristoffer Tjalve.
+- [Wilderness.land](https://cloudlord.management/content/estates/wilderness-land.md): An interactive map inviting visitors to wander through hundreds of websites.
+- [Internet Phone Book](https://cloudlord.management/content/estates/internet-phone-book.md): A printed publication for exploring personal websites and the poetic web.
+- [URL Poetry Club](https://cloudlord.management/content/estates/url-poetry-club.md): Found poetry made from domain names, exploring internet memory and online kinship.
+- [Postcard.place](https://cloudlord.management/content/estates/postcard-place.md): An offline travel email project.
+- [Apossible](https://cloudlord.management/content/estates/apossible.md): An investigation of human flourishing.
+
+## Optional
+
+- [Calendar](https://cloudlord.management/content/calendar.md): Upcoming and past talks, gatherings, and other appearances; consult this source for current dates.
+- [Sitemap](https://cloudlord.management/sitemap.xml): Index of the site's public HTML pages.
